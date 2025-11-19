@@ -140,10 +140,4 @@ function getRelatedArticles(articleId, limit = 3) {
     .slice(0, limit);
 }
 
-module.exports = {
-  getArticles,
-  getArticleById,
-  getTopics,
-  searchArticles,
-  getRelatedArticles,
-};
+export { getArticles, getArticleById, getTopics, searchArticles, getRelatedArticles };

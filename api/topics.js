@@ -1,5 +1,5 @@
-const { getTopics } = require('./_data');
+import { getTopics } from './_data.js';
 
-module.exports = function handler(_req, res) {
+export default function handler(_req, res) {
   res.status(200).json({ topics: getTopics() });
-};
+}
