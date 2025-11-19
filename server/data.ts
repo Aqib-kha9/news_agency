@@ -1,4 +1,4 @@
-import { Article, Author, Topic } from "@shared/api";
+import { Article, Author, Topic } from "../shared/api";
 
 const authors: Author[] = [
   {
