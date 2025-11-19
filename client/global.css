@@ -1,0 +1,192 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme - Light mode (default)
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 10 14% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 10 14% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 10 14% 10%;
+
+    --primary: 10 14% 10%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 10 14% 10%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 2 100% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 10 14% 10%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 10 14% 10%;
+    --sidebar-primary: 10 14% 10%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 10 14% 10%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    --sidebar-ring: 2 100% 52%;
+  }
+
+  .dark {
+    --background: 10 14% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 10 14% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 10 14% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 10 14% 10%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 2 100% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 2 100% 52%;
+
+    --sidebar-background: 10 14% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 0 0% 98%;
+    --sidebar-primary-foreground: 10 14% 10%;
+    --sidebar-accent: 217.2 32.6% 17.5%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 217.2 32.6% 17.5%;
+    --sidebar-ring: 2 100% 52%;
+  }
+
+  .sepia {
+    --background: 34 14% 97%;
+    --foreground: 25 25% 20%;
+
+    --card: 34 14% 100%;
+    --card-foreground: 25 25% 20%;
+
+    --popover: 34 14% 100%;
+    --popover-foreground: 25 25% 20%;
+
+    --primary: 25 25% 20%;
+    --primary-foreground: 34 14% 97%;
+
+    --secondary: 34 30% 85%;
+    --secondary-foreground: 25 25% 20%;
+
+    --muted: 34 30% 85%;
+    --muted-foreground: 25 25% 40%;
+
+    --accent: 30 60% 55%;
+    --accent-foreground: 34 14% 97%;
+
+    --destructive: 12 100% 55%;
+    --destructive-foreground: 34 14% 97%;
+
+    --border: 34 30% 85%;
+    --input: 34 30% 85%;
+    --ring: 25 25% 20%;
+
+    --sidebar-background: 34 14% 95%;
+    --sidebar-foreground: 25 25% 20%;
+    --sidebar-primary: 25 25% 20%;
+    --sidebar-primary-foreground: 34 14% 97%;
+    --sidebar-accent: 34 30% 85%;
+    --sidebar-accent-foreground: 25 25% 20%;
+    --sidebar-border: 34 30% 85%;
+    --sidebar-ring: 30 60% 55%;
+  }
+
+  .sepia.dark {
+    --background: 25 25% 15%;
+    --foreground: 34 14% 95%;
+
+    --card: 25 25% 18%;
+    --card-foreground: 34 14% 95%;
+
+    --popover: 25 25% 15%;
+    --popover-foreground: 34 14% 95%;
+
+    --primary: 34 14% 95%;
+    --primary-foreground: 25 25% 15%;
+
+    --secondary: 25 30% 30%;
+    --secondary-foreground: 34 14% 95%;
+
+    --muted: 25 30% 30%;
+    --muted-foreground: 34 20% 70%;
+
+    --accent: 30 60% 55%;
+    --accent-foreground: 25 25% 15%;
+
+    --destructive: 12 100% 55%;
+    --destructive-foreground: 34 14% 95%;
+
+    --border: 25 30% 30%;
+    --input: 25 30% 30%;
+    --ring: 30 60% 55%;
+
+    --sidebar-background: 25 25% 15%;
+    --sidebar-foreground: 34 14% 95%;
+    --sidebar-primary: 34 14% 95%;
+    --sidebar-primary-foreground: 25 25% 15%;
+    --sidebar-accent: 25 30% 30%;
+    --sidebar-accent-foreground: 34 14% 95%;
+    --sidebar-border: 25 30% 30%;
+    --sidebar-ring: 30 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
